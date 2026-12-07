@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dev Technologies | Websites, Google Maps & SEO for US Small Businesses</title>
+<meta name="claude:search" content="Business website for a web development agency offering websites, Google Business Profile optimization, local SEO and digital marketing to US small businesses. Visitors compare three fixed-price packages and request a free website audit through a form. Clean navy and orange landing page with pricing cards, process steps and FAQ.">
+<meta name="description" content="Fast, mobile-friendly websites, Google Business Profile optimization and local SEO for US small businesses. Fixed prices from $499. Get a free website audit.">
+<meta property="og:title" content="Dev Technologies | Websites & SEO for US Small Businesses">
+<meta property="og:description" content="Fixed-price websites, Google Maps optimization and SEO. Get a free website audit.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/plus-jakarta-sans@5/800.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Dev Technologies","description":"Website development, Google Business Profile optimization, SEO and digital marketing for small businesses.","areaServed":["US","GB","CA"],"telephone":"+91-9327817842","priceRange":"$499-$3999"}
+</script>
+<style>
+:root{
+  --ink:#0f1b2d; --ink-2:#3b4a5e; --muted:#6b7a8f;
+  --bg:#fbfaf7; --card:#ffffff; --line:#e6e2d9;
+  --brand:#14305a; --accent:#f26b3a; --accent-2:#ffe3d6; --ok:#1f7a55;
+  --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;border:0;cursor:pointer;font-size:16px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,107,58,.3)}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.btn.ghost:hover{box-shadow:none;background:var(--brand);color:#fff}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;font-size:20px;text-decoration:none;color:var(--brand);letter-spacing:-.3px}
+.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:26px;align-items:center}
+.navlinks a{text-decoration:none;font-weight:600;font-size:15px;color:var(--ink-2)}
+.navlinks a:hover{color:var(--accent)}
+.navlinks .btn{color:#fff;padding:10px 20px;font-size:15px}
+@media(max-width:780px){.navlinks a:not(.btn){display:none}}
+
+/* hero */
+.hero{padding:80px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--accent-2);color:#a63c14;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px;margin-bottom:22px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(36px,5.2vw,58px);line-height:1.08;letter-spacing:-1.5px;font-weight:800;color:var(--brand)}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:19px;color:var(--ink-2);margin:22px 0 32px;max-width:560px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:14.5px;font-weight:600}
+.trust span::before{content:"✓ ";color:var(--ok)}
+.score-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 30px 60px -30px rgba(20,48,90,.35)}
+.score-card h3{font-size:15px;color:var(--muted);font-weight:600;margin-bottom:18px}
+.metric{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.metric:last-of-type{border:0}
+.badge{font-weight:800;font-size:13px;padding:4px 10px;border-radius:8px}
+.bad{background:#fde4e1;color:#b42318}.good{background:#dcf3e7;color:var(--ok)}
+.arrow{font-size:13px;color:var(--muted);text-align:center;margin-top:16px}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr}.hero{padding:50px 0}}
+
+/* sections */
+section{padding:80px 0}
+.eyebrow{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:10px}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-.8px;color:var(--brand);font-weight:800;max-width:700px}
+.sub{color:var(--ink-2);margin-top:14px;max-width:640px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:44px}
+@media(max-width:880px){.grid3,.grid2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.card h3{font-size:19px;color:var(--brand);margin-bottom:8px}
+.card p{color:var(--ink-2);font-size:15.5px}
+.icon{width:46px;height:46px;border-radius:12px;background:var(--accent-2);display:grid;place-items:center;font-size:22px;margin-bottom:16px}
+.problems{background:var(--brand);color:#fff}
+.problems h2{color:#fff}.problems .sub{color:#c9d5e6}
+.problems .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.problems .card h3{color:#fff}.problems .card p{color:#c9d5e6}
+.problems .num{font-size:42px;font-weight:800;color:var(--accent);line-height:1;margin-bottom:10px}
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;align-items:stretch}
+@media(max-width:920px){.price-grid{grid-template-columns:1fr}}
+.price{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px 28px;display:flex;flex-direction:column;position:relative}
+.price.featured{border:2px solid var(--accent);box-shadow:0 30px 60px -32px rgba(242,107,58,.55)}
+.ribbon{position:absolute;top:-14px;left:28px;background:var(--accent);color:#fff;font-size:12.5px;font-weight:800;padding:5px 12px;border-radius:999px;letter-spacing:.4px}
+.price h3{font-size:18px;color:var(--brand)}
+.amount{font-size:46px;font-weight:800;color:var(--brand);letter-spacing:-1.5px;margin:10px 0 2px}
+.amount small{font-size:15px;color:var(--muted);font-weight:600;letter-spacing:0}
+.offer{display:inline-block;background:#fff4d6;color:#8a5a00;font-size:13px;font-weight:600;padding:4px 10px;border-radius:8px;margin-bottom:14px}
+.price ul{list-style:none;margin:16px 0 26px;flex:1}
+.price li{padding:7px 0 7px 26px;position:relative;font-size:15px;color:var(--ink-2)}
+.price li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+.price .btn{text-align:center}
+.note{text-align:center;color:var(--muted);font-size:14px;margin-top:22px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px;counter-reset:s}
+@media(max-width:880px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{border-top:3px solid var(--brand);padding-top:18px;counter-increment:s}
+.step::before{content:"0" counter(s);font-weight:800;color:var(--accent);font-size:14px}
+.step h3{font-size:18px;color:var(--brand);margin:6px 0}
+.step p{font-size:15px;color:var(--ink-2)}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+@media(max-width:880px){.about{grid-template-columns:1fr}}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.stat b{display:block;font-size:32px;color:var(--brand);letter-spacing:-1px}
+.stat span{color:var(--muted);font-size:14px;font-weight:600}
+
+/* audit form */
+.audit{background:linear-gradient(160deg,#14305a 0%,#0f1b2d 100%);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:.9fr 1.1fr;gap:46px}
+@media(max-width:880px){.audit{grid-template-columns:1fr;padding:32px 22px}}
+.audit h2{color:#fff}.audit .sub{color:#c9d5e6}
+.audit ul{list-style:none;margin-top:26px}
+.audit li{padding:8px 0 8px 30px;position:relative;color:#e4ebf5}
+.audit li::before{content:"→";position:absolute;left:0;color:var(--accent);font-weight:800}
+form{background:#fff;color:var(--ink);border-radius:20px;padding:28px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+label{display:block;font-size:13.5px;font-weight:600;color:var(--ink-2);margin:14px 0 6px}
+input,textarea{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:12px 14px;font:inherit;font-size:15.5px;background:#fdfcfa}
+input:focus,textarea:focus{outline:none;border-color:var(--accent);background:#fff}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.checks label{display:flex;gap:8px;align-items:center;margin:0;font-weight:500;font-size:14.5px;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:10px;cursor:pointer}
+.checks input{width:auto}
+form .btn{width:100%;margin-top:20px}
+.fine{font-size:12.5px;color:var(--muted);margin-top:12px;text-align:center}
+.msg{display:none;margin-top:14px;padding:14px;border-radius:10px;font-size:15px}
+.msg.ok{display:block;background:#dcf3e7;color:var(--ok)}
+.msg.err{display:block;background:#fde4e1;color:#b42318}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-top:12px}
+summary{font-weight:600;cursor:pointer;color:var(--brand);list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--accent);font-weight:800;font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--ink-2);font-size:15.5px}
+
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:14.5px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px}
+footer a{color:var(--brand);font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="#" class="logo">Dev<span>.</span>Technologies</a>
+      <div class="navlinks">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#process">Process</a>
+        <a id="portfolioNav" href="#">Portfolio</a>
+        <a href="#audit" class="btn">Free Audit</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill" data-offer>Holiday pricing until December 25</div>
+      <h1>Websites that turn Google searches into <em>paying customers.</em></h1>
+      <p class="lead">We build fast, mobile-friendly websites and get small businesses found on Google Maps in their city. Fixed prices, US-hours support, and no long contracts.</p>
+      <div class="cta-row">
+        <a href="#audit" class="btn">Get my free website audit</a>
+        <a href="#pricing" class="btn ghost">See pricing</a>
+      </div>
+      <div class="trust">
+        <span>Launch in 7–14 days</span>
+        <span>Fixed, upfront pricing</span>
+        <span>You own your website</span>
+      </div>
+    </div>
+    <div class="score-card" aria-label="Example website audit">
+      <h3>WHAT A TYPICAL AUDIT FINDS</h3>
+      <div class="metric">Mobile load time <span class="badge bad">8.4s</span></div>
+      <div class="metric">"Call now" / "Book" button <span class="badge bad">Missing</span></div>
+      <div class="metric">Google Maps ranking <span class="badge bad">Page 3</span></div>
+      <div class="metric">Business hours consistent <span class="badge bad">No</span></div>
+      <div class="arrow">↓ after Dev Technologies</div>
+      <div class="metric">Mobile load time <span class="badge good">1.9s</span></div>
+      <div class="metric">Google Maps ranking <span class="badge good">Top 3</span></div>
+      <p class="fine">Example only. Results vary by business and location.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMS -->
+<section class="problems">
+  <div class="wrap">
+    <div class="eyebrow">Why you're losing customers</div>
+    <h2>Most small business websites leak customers in three places.</h2>
+    <div class="grid3">
+      <div class="card"><div class="num">01</div><h3>Too slow on phones</h3><p>Most local searches happen on a phone. If your site takes more than a few seconds to load, people tap back and call the next business.</p></div>
+      <div class="card"><div class="num">02</div><h3>Invisible on Google Maps</h3><p>An incomplete or inconsistent Google Business Profile keeps you out of the top 3 map results, which is where most local clicks go.</p></div>
+      <div class="card"><div class="num">03</div><h3>No clear next step</h3><p>Visitors can't see how to call, book or buy within the first five seconds, so they leave without contacting you.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">Services</div>
+    <h2>Everything your business needs online, from one team.</h2>
+    <p class="sub">Restaurants, clinics, contractors, salons, retail and local service businesses across the US, UK and Canada.</p>
+    <div class="grid3">
+      <div class="card"><div class="icon">🖥️</div><h3>Website design & development</h3><p>Modern, fast, mobile-first websites with clear call, booking and shop buttons. Built on WordPress, Shopify or custom code.</p></div>
+      <div class="card"><div class="icon">📍</div><h3>Google Business Profile</h3><p>Correct categories, hours, photos, posts and keywords, plus a review strategy to help you climb the local map pack.</p></div>
+      <div class="card"><div class="icon">🔎</div><h3>Local SEO</h3><p>Keyword research for your city, on-page optimization, local citations and content that ranks for "near me" searches.</p></div>
+      <div class="card"><div class="icon">📣</div><h3>Digital marketing</h3><p>Social media content, email campaigns and Meta or Google ads set up to bring in calls and bookings, not just likes.</p></div>
+      <div class="card"><div class="icon">⚙️</div><h3>Custom web apps</h3><p>Booking systems, customer portals and dashboards built with .NET and Angular by an enterprise-grade engineering team.</p></div>
+      <div class="card"><div class="icon">🛠️</div><h3>Care & maintenance</h3><p>Updates, backups, security checks and small edits, so your site keeps working while you run your business.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" style="background:#f3f0e9">
+  <div class="wrap">
+    <div class="eyebrow">Pricing</div>
+    <h2>Simple, fixed prices. No surprises.</h2>
+    <p class="sub">All prices in US dollars. 50% to start, 50% on launch.</p>
+    <div class="price-grid">
+      <div class="price">
+        <h3>Google Profile Boost</h3>
+        <div class="amount">$499 <small>one-time</small></div>
+        <ul>
+          <li>Full Google Business Profile audit</li>
+          <li>Categories, services & keywords optimized</li>
+          <li>Hours, photos & description fixed</li>
+          <li>Review-request strategy and templates</li>
+          <li>Local citations cleanup</li>
+        </ul>
+        <a href="#audit" class="btn ghost">Get started</a>
+      </div>
+      <div class="price">
+        <h3>Business Website</h3>
+        <div class="amount">$999 <small>one-time</small></div>
+        <span class="offer" data-offer>🎄 Holiday price until Dec 25</span>
+        <ul>
+          <li>Up to 6 custom-designed pages</li>
+          <li>Mobile-first and fast-loading</li>
+          <li>Click-to-call, booking or quote form</li>
+          <li>Basic on-page SEO setup</li>
+          <li>Launch in 7–14 days</li>
+        </ul>
+        <a href="#audit" class="btn ghost">Get started</a>
+      </div>
+      <div class="price featured">
+        <div class="ribbon">BEST VALUE</div>
+        <h3>Complete Growth Package</h3>
+        <div class="amount">$3,999 <small>package</small></div>
+        <ul>
+          <li>Everything in Business Website</li>
+          <li>Everything in Google Profile Boost</li>
+          <li>Local SEO: keyword research and on-page optimization</li>
+          <li>Digital marketing: social media and email campaigns</li>
+          <li>A dedicated marketing manager</li>
+        </ul>
+        <a href="#audit" class="btn">Book a free audit</a>
+      </div>
+    </div>
+    <p class="note">Need an online store or a custom web app? Request an audit and we'll send a fixed quote.</p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="eyebrow">How it works</div>
+    <h2>From audit to launch in four steps.</h2>
+    <div class="steps">
+      <div class="step"><h3>Free audit</h3><p>We review your website and Google listing and send you a short video with the top fixes.</p></div>
+      <div class="step"><h3>Fixed quote</h3><p>You get a clear plan and one fixed price. No hourly billing.</p></div>
+      <div class="step"><h3>Build</h3><p>We design and build, sharing progress links so you can give feedback at every stage.</p></div>
+      <div class="step"><h3>Launch & grow</h3><p>We go live, track your calls and rankings, and keep improving.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section style="background:#f3f0e9">
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow">Who we are</div>
+      <h2>Enterprise engineering at small-business prices.</h2>
+      <p class="sub">Dev Technologies is led by Parag Kapatel, a senior full-stack engineer who leads development on large healthcare software platforms used by hospital groups. We bring the same standards for quality, security and reliable delivery to every small business website.</p>
+      <p class="sub">We work US business hours for calls, and reply within one business day.</p>
+      <div class="cta-row" style="margin-top:26px"><a id="portfolioBtn" href="#" class="btn ghost">View our portfolio</a></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>5+ yrs</b><span>building web software</span></div>
+      <div class="stat"><b>7–14</b><span>days to launch a website</span></div>
+      <div class="stat"><b>25+</b><span>system integrations delivered</span></div>
+      <div class="stat"><b>100%</b><span>yours: code, domain & content</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- AUDIT FORM -->
+<section id="audit">
+  <div class="wrap">
+    <div class="audit">
+      <div>
+        <div class="eyebrow">Free website audit</div>
+        <h2>Find out what's costing you customers. Free.</h2>
+        <p class="sub">Tell us about your business and we'll send a personal video review within 2 business days.</p>
+        <ul>
+          <li>Mobile speed and usability check</li>
+          <li>Google Maps and local SEO review</li>
+          <li>Top 3 quick wins you can act on right away</li>
+          <li>No cost, no obligation, no spam</li>
+        </ul>
+      </div>
+      <form id="auditForm" novalidate>
+        <div class="row">
+          <div><label for="name">Your name *</label><input id="name" name="name" required autocomplete="name"></div>
+          <div><label for="business">Business name *</label><input id="business" name="business" required autocomplete="organization"></div>
+        </div>
+        <label for="website">Website URL (if you have one)</label>
+        <input id="website" name="website" type="url" placeholder="https://" autocomplete="url">
+        <div class="row">
+          <div><label for="email">Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="row">
+          <div><label for="city">City / State</label><input id="city" name="city" placeholder="e.g. Dallas, TX"></div>
+          <div><label for="industry">Industry</label><input id="industry" name="industry" placeholder="e.g. Dental clinic"></div>
+        </div>
+        <label>What would you like to improve?</label>
+        <div class="checks">
+          <label><input type="checkbox" name="interest" value="New website"> New website</label>
+          <label><input type="checkbox" name="interest" value="Google Maps ranking"> Google Maps</label>
+          <label><input type="checkbox" name="interest" value="SEO"> SEO</label>
+          <label><input type="checkbox" name="interest" value="Marketing / ads"> Marketing / ads</label>
+        </div>
+        <label for="message">Anything else?</label>
+        <textarea id="message" name="message" rows="3"></textarea>
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <button class="btn" type="submit" id="submitBtn">Send me my free audit</button>
+        <div class="msg" id="formMsg" role="status"></div>
+        <p class="fine">We'll only use your details to send your audit.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">FAQ</div>
+    <h2>Questions business owners ask us.</h2>
+    <div style="max-width:780px;margin-top:30px">
+      <details><summary>Where is your team based?</summary><p>Our development team is based in India, and we schedule calls during US business hours. Clients get enterprise-level work at a fair, fixed price.</p></details>
+      <details><summary>How do payments work?</summary><p>50% upfront and 50% when your site goes live. We accept PayPal, Wise and international bank transfer, and invoice in US dollars.</p></details>
+      <details><summary>Will I own my website?</summary><p>Yes. The domain, content and code are yours. We can host it for you, or hand everything over to your own hosting account.</p></details>
+      <details><summary>How long does a website take?</summary><p>Most small business websites launch in 7–14 days once we have your content. Larger sites and custom apps get a timeline in your quote.</p></details>
+      <details><summary>Can you work with my existing website?</summary><p>Yes. Often a redesign, speed fixes and SEO updates on your current platform (WordPress, Wix, Squarespace or Shopify) are enough.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b style="color:var(--brand)">Dev Technologies</b> · Websites, SEO & digital marketing<br>© <span id="yr">2026</span> Dev Technologies. All rights reserved.</div>
+    <div>
+      <a id="emailLink" href="#">Email us</a> &nbsp;·&nbsp;
+      <a href="https://wa.me/919327817842" target="_blank" rel="noopener">WhatsApp</a> &nbsp;·&nbsp;
+      <a href="#audit">Free audit</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ===== SETTINGS: edit these 3 lines before uploading ===== */
+const FORM_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID"; // free form inbox: create one at formspree.io and paste its URL here
+const CONTACT_EMAIL = "hello@yourdomain.com";               // your business email
+const PORTFOLIO_URL = "#";                                   // link to your portfolio page
+const OFFER_ENDS    = new Date("2026-12-26T00:00:00-05:00"); // holiday badges hide after Dec 25 (US Eastern)
+/* ========================================================== */
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+["portfolioNav","portfolioBtn"].forEach(id => document.getElementById(id).href = PORTFOLIO_URL);
+document.getElementById("emailLink").href = "mailto:" + CONTACT_EMAIL;
+if (new Date() >= OFFER_ENDS) document.querySelectorAll("[data-offer]").forEach(el => el.remove());
+
+const form = document.getElementById("auditForm");
+const msg = document.getElementById("formMsg");
+const btn = document.getElementById("submitBtn");
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  msg.className = "msg";
+  const req = ["name","business","email"];
+  for (const id of req) {
+    const el = document.getElementById(id);
+    if (!el.value.trim() || (id === "email" && !el.checkValidity())) {
+      msg.className = "msg err"; msg.textContent = "Please fill in your name, business name and a valid email.";
+      el.focus(); return;
+    }
+  }
+  const data = new FormData(form);
+  const interests = data.getAll("interest").join(", ");
+  data.delete("interest"); data.append("interests", interests);
+  data.append("_subject", "Free audit request: " + data.get("business"));
+
+  // Not configured yet → open the visitor's email app instead
+  if (FORM_ENDPOINT.includes("YOUR_FORM_ID")) {
+    const body = [...data.entries()].filter(([k]) => !k.startsWith("_")).map(([k,v]) => `${k}: ${v}`).join("\n");
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Free audit request: " + data.get("business"))}&body=${encodeURIComponent(body)}`;
+    return;
+  }
+
+  btn.disabled = true; btn.textContent = "Sending…";
+  try {
+    const res = await fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } });
+    if (!res.ok) throw new Error();
+    form.reset();
+    msg.className = "msg ok";
+    msg.textContent = "Thank you! We'll send your free audit within 2 business days.";
+  } catch {
+    msg.className = "msg err";
+    msg.textContent = "Something went wrong. Please email us at " + CONTACT_EMAIL + ".";
+  } finally {
+    btn.disabled = false; btn.textContent = "Send me my free audit";
+  }
+});
+</script>
+</body>
+</html>
